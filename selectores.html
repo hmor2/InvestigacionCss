@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Original</title>
+
+    <style>
+        .btn-hover {
+            background-color: #2d89ef;
+            color: #fff;
+            border: 1px solid #1b5fa7;
+            padding: 10px 16px;
+            cursor: pointer;
+            transition: background-color .2s ease;
+        }
+        .btn-hover:hover {
+            background-color: #e67e22;
+        }
+
+        .borde-px { border: 3px solid #e74c3c; }
+        .borde-pt { border: 2pt dashed gray; }
+        .borde-cm { border: 0.1cm solid #27ae60; }
+
+        .grande {
+            font-size: 2em;
+        }
+
+        .azul {
+            color: blue;
+        }
+
+        .demo {
+            margin: 10px 0;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header class="demo borde-cm">
+        <div>
+            <h2 title="main cabecera otro">Titulo secundario en cabecera</h2>
+        </div>
+    </header>
+
+    <h2 lang="es-MX" class="grande">Titulo Secundario 2</h2>
+    <h2 title="otro">Titulo Secundario</h2>
+    <h2 lang="es-ES">Titulo Terciario</h2>
+
+    <p>Texto de prueba</p>
+
+    <p class="prueba grande">Texto con clase</p>
+    <p class="prueba">Texto con clase</p>
+
+    <div class="demo borde-px">
+        <article>
+            <p class="prueba grande">Texto con clase</p>
+            <p class="rojo naranja" id="grisaceo">Texto con clase</p>
+            <p class="prueba">Texto con clase</p>
+        </article>
+    </div>
+
+    <button class="btn-hover">Pasa el mouse aquí</button>
+    <p>Hola</p>
+
+    <section class="demo borde-pt">
+        <h3>Texto lorem ipsum</h3>
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            <span class="azul">Este texto dentro del span está en color azul.</span>
+            Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.
+        </p>
+    </section>
+
+    <section class="demo">
+        <h3>Medidas relativas</h3>
+        <ul>
+            <li><strong>%</strong>: relativo al tamaño del contenedor o propiedad padre (según la propiedad CSS usada).</li>
+            <li><strong>em</strong>: relativo al font-size del elemento padre.</li>
+            <li><strong>rem</strong>: relativo al font-size del elemento raíz (<code>html</code>).</li>
+            <li><strong>ex</strong>: relativo a la altura de la “x” de la fuente actual (menos usado).</li>
+            <li><strong>vw / vh</strong>: relativo al ancho / alto de la ventana.</li>
+        </ul>
+    </section>
+
+    <section class="demo">
+        <h3>Modelo de caja en CSS</h3>
+        <p>
+            El modelo de caja define que cada elemento tiene:
+            <strong>content</strong> (contenido),
+            <strong>padding</strong> (espacio interno),
+            <strong>border</strong> (borde),
+            y <strong>margin</strong> (espacio externo).
+            El tamaño visual final resulta de la suma de esas partes.
+        </p>
+    </section>
+
+    <section class="demo">
+        <h3>Selectores y combinaciones</h3>
+        <ul>
+            <li><code>p + p</code>: selecciona el <strong>p inmediato siguiente</strong> a otro p.</li>
+            <li><code>div + p</code>: selecciona el <strong>primer p</strong> que va justo después de un div.</li>
+            <li><code>div &gt; p</code>: selecciona p que sean <strong>hijos directos</strong> de div.</li>
+            <li><code>p#azul</code>: selecciona el p con <strong>id="azul"</strong>.</li>
+            <li><code>p ~ p</code>: selecciona todos los p <strong>hermanos posteriores</strong> de otro p.</li>
+            <li><code>h2[title ~= "otro"]</code>: h2 cuyo atributo title contiene la palabra exacta "otro".</li>
+            <li><code>h2[lang |= "es"]</code>: h2 con lang "es" o que inicia con "es-" (ej. es-MX, es-ES).</li>
+            <li><code>[title]</code>: selecciona cualquier elemento que tenga atributo title, sin importar valor.</li>
+        </ul>
+    </section>
+</body>
+</html>
